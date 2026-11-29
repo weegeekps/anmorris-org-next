@@ -1,3 +1,9 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
 {% set current_year = now() | date(format="%Y") | int %}
 <footer class="grow border-t mb-4 mt-8 pt-2">
     <div class="flex flex-row items-start justify-between">
@@ -6,7 +12,7 @@
         </div>
         <div>
             <a class="inline text-xs mb-0" href="{{ config.extra.github_repo }}">
-                <img src="/github.svg" />
+                <img src="/icons/github.svg" />
             </a>
         </div>
     </div>

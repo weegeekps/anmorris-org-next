@@ -1,0 +1,34 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{#
+Renders a link to GitHub that has the GitHub logo next to it.
+
+We calculate the link_body prior to render as Zola will try to treat well formatted HTML as code in some situations.
+#}
+{% component github(repo: string, owner = "weegeekps", inline = true) %}
+{% set repo_path = owner ~ "/" ~ repo %}
+{% set url = "https://github.com/" ~ repo_path %}
+{% if body is defined and body | trim != "" %}
+    {% set link_body = body %}
+{% else %}
+    {% set link_body = "/" ~ repo_path %}
+{% endif %}
+{# We have to disable djlint for this.
+{# djlint:off #}
+{% if inline %}
+<span class="inline-flex">
+    <img src="/icons/github.svg" />
+    <a class="pl-1" href="{{ url | safe }}">{{ link_body }}</a>
+</span>
+{% else %}
+<div class="flex mb-4">
+    <img src="/icons/github.svg" />
+    <a class="pl-1" href="{{ url | safe }}">{{ link_body }}</a>
+</div>
+{% endif %}
+{# djlint: on #}
+{% endcomponent github %}

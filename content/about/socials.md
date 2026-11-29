@@ -1,13 +1,19 @@
 +++
+# SPDX-FileCopyrightText: 2026 Adam N. Morris
+# 
+# SPDX-License-Identifier: CC-BY-SA-4.0
+
 title = "My Socials"
 description = "Links to my social networking accounts and various interviews and presentations I've given."
 date = 2026-11-27
 updated = 2026-11-27
-weight = 10
+weight = 90
 +++
 
-Here's my socials.
+## Social Networking Accounts
 
-Look at these great interviews I've given.
+{{ <todo message="Fill in my social networking accounts." /> }}
 
-Here's some cool presentations.
+## Interviews and Presentations
+
+{{ <todo message="Fill in a list of interviews and presentations I've given." /> }}

@@ -1,4 +1,8 @@
 +++
+# SPDX-FileCopyrightText: 2026 Adam N. Morris
+# 
+# SPDX-License-Identifier: CC-BY-SA-4.0
+
 title = "A fake blog post."
 description = "This is a stub for testing things out until I get a real blog post."
 date = 2026-11-27

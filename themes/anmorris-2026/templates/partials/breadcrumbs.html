@@ -1,0 +1,22 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{% if page or section %}
+    {% set current = page | default(value=section) %}
+    <nav aria-label="Navigation breadcrumbs" role="navigation">
+        <ol class="breadcrumbs flex text-sm pl-4 list-none">
+            {% for ancestor in current.ancestors %}
+                {% set parent = get_section(path=ancestor) %}
+                {% if loop.first %}
+                    <li><a class="uppercase" href="{{ get_url(path="/") }}">Home</a></li>
+                {% else %}
+                    <li><a class="uppercase" href="{{ parent.permalink | safe }}">{{ parent.title }}</a></li>
+                {% endif %}
+            {% endfor %}
+            <li><a class="uppercase" href="{{ current.permalink | safe }}">{{ current.title }}</a></li>
+        </ol>
+    </nav>
+{% endif %}

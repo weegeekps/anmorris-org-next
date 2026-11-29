@@ -1,7 +1,14 @@
 +++
+# SPDX-FileCopyrightText: 2026 Adam N. Morris
+# 
+# SPDX-License-Identifier: CC-BY-SA-4.0
+
 title = "Papa Zulu"
 description = "An experimental Project Zomboid server I run."
+date = 2026-11-29
+updated = 2026-11-29
 weight = 50
+draft = true
 +++
 
-Here's some stuff about Papa Zulu.
+{{ <todo message="Fill in information about Papa Zulu" /> }}

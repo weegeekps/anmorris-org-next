@@ -8,6 +8,7 @@ SPDX-License-Identifier: GPL-3.0-only
 {% block title %}{{ section.title }} | {{ config.title }}{% endblock title %}
 
 {% block main %}
+    {% include "partials/breadcrumbs.html" %}
     <section>
         <header>
             <h1>{{ section.title }}</h1>

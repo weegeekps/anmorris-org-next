@@ -1,0 +1,21 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{# 
+This is a todo stub to serve as a reminder for me.
+
+If it's included in a non-draft page, it will fail the CI build. 
+#}
+{% component todo(message: string) %}
+<div class="flex items-center border-2 border-red-800 border-solid mb-4">
+    <div class="flex-initial bg-red-800 p-2">
+        <p class="text-white font-bold m-0">TODO</p>
+    </div>
+    <div class="flex-1">
+        <p class="m-0 pl-2">{{ message }}</p>
+    </div>
+</div>
+{% endcomponent todo %}
