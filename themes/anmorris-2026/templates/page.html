@@ -17,6 +17,9 @@ SPDX-License-Identifier: GPL-3.0-only
             {% endif %}
             {% if page.updated is defined and page.date is defined and page.updated is not none and page.date is not none %}
                 <p class="font-header italic">Last updated {{ page.updated }}, originally written {{ page.date }}</p>
+            {% elif page.updated is defined and page.date is defined and page.updated is not none and page.date is none %}
+                {# Some pages do not need the originally written date. #}
+                <p class="font-header italic">Last updated {{ page.updated }}</p>
             {% elif page.date is defined and page.date is not none %}
                 <p class="font-header italic">Written on {{ page.date }}</p>
             {% endif %}

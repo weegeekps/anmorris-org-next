@@ -1,0 +1,24 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{#
+Renders an icon with a link.
+#}
+{% component icon_link(href: string, icon_src: string, inline = true) -%}
+{# djlint:off #}
+{% if inline %}
+<span class="inline-flex">
+    <img src="{{ icon_src }}" />
+    <a class="pl-1" href="{{ href | safe }}">{{ body }}</a>
+</span>
+{% else %}
+<div class="flex mb-4">
+    <img src="{{ icon_src }}" />
+    <a class="pl-1" href="{{ href | safe }}">{{ body }}</a>
+</div>
+{% endif %}
+{# djlint:on #}
+{%- endcomponent %}
