@@ -5,8 +5,8 @@
 
 title = "Extra Life Overlay"
 description = "An overlay for streaming during Extra Life campaigns."
+authors = ["Adam N. Morris"]
 date = 2026-11-29
-updated = 2026-11-29
 weight = 10
 +++
 

@@ -4,9 +4,10 @@ SPDX-FileCopyrightText: 2026 Adam N. Morris
 SPDX-License-Identifier: GPL-3.0-only
 #}
 
-{% component quote(author: string) %}
+{% component quote(author: string, citation: string = none, citation_url: string = none) %}
 <div class="ml-8 mb-4">
     <p class="text-xl italic">{{ body }}</p>
-    <p>-{{ author }}</p>
+    <p>—{{ author }}{% if citation is not none %}, <a class="italic"
+                                                      href="{{ citation_url | safe }}">{{ citation }}</a>{% endif %}</p>
 </div>
 {% endcomponent quote %}

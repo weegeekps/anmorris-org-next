@@ -7,7 +7,6 @@ title = "My Computers"
 description = "A brief history of cool computers I've owned."
 authors = ["Adam N. Morris"]
 date = 2026-11-29
-updated = 2026-11-29
 weight = 10
 draft = true
 +++

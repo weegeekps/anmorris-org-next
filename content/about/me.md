@@ -7,7 +7,6 @@ title = "About Me"
 description = "Brief description of who I am and what I am interested in."
 authors = ["Adam N. Morris"]
 date = 2026-11-27
-updated = 2026-11-27
 weight = 0
 template = "biography.html"
 +++

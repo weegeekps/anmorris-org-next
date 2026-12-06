@@ -12,7 +12,11 @@ weight = 90
 
 ## Social Networking Accounts
 
-{{ <todo message="Fill in my social networking accounts." /> }}
+ - [![GitHub](/icons/github.svg) GitHub]
+ - [![LinkedIn](/icons/linkedin.svg) LinkedIn]
+ - [![Mastodon](/icons/mastodon.svg) Mastodon]
+ - [![Steam](/icons/steam.svg) Steam]
+ - Discord, but ask me for it.
 
 ## Interviews and Presentations
 

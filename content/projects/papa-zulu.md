@@ -5,8 +5,8 @@
 
 title = "Papa Zulu"
 description = "An experimental Project Zomboid server I run."
+authors = ["Adam N. Morris"]
 date = 2026-11-29
-updated = 2026-11-29
 weight = 50
 draft = true
 +++
