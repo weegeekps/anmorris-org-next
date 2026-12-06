@@ -1,0 +1,39 @@
+
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{% component _dump(data) %}
+{# djlint: off #}
+<ul>
+{% if data is map %}
+{% for k, v in data %}
+<li>
+{{ k }}
+{{ <_dump data={ v } /> }}
+</li>
+{% endfor %}
+{% elif data is array %}
+{% for d in data %}
+<li>{{ d }}</li>
+{% endfor %}
+{% elif data is string or data is number or data is bool %}
+<li>{{ data }}</li>
+{% else %}
+<li><em>null</em></li>
+{% endif %}
+</ul>
+{# djlint: on #}
+{% endcomponent _dump %}
+
+{# 
+This is a tool for dumping objects from Tera.
+#}
+{% component debug(data) %}
+<div class="debug">
+    {{ <todo message="Remove this debugging block!" /> }}
+    {{ <_dump data={ data } /> }}
+</div>
+{% endcomponent debug %}

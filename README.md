@@ -15,7 +15,7 @@ This repo contains the Zola site-generator and content for [anmorris.org](https:
 ## Project Structure
 
 | Path                    | Purpose                                                                                         |
-| ----------------------- | ----------------------------------------------------------------------------------------------- |
+| --- | --- |
 | `content/`              | Site pages and blog posts. Never AI-generated.                                                  |
 | `themes/anmorris-2026/` | Active custom Zola theme. Contains all Tera templates. Update `theme` in `zola.toml` to switch. |
 | `src/`                  | TypeScript and CSS entry points, compiled by Vite.                                              |
