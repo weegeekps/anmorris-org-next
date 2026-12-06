@@ -12,6 +12,8 @@ SPDX-License-Identifier: GPL-3.0-only
                 {% set parent = get_section(path=ancestor) %}
                 {% if loop.first %}
                     <li><a class="uppercase" href="{{ get_url(path="/") }}">Home</a></li>
+                {% elif parent.extra.skip_link is defined and parent.extra.skip_link %}
+                    <li class="uppercase">{{ parent.title }}</li>
                 {% else %}
                     <li><a class="uppercase" href="{{ parent.permalink | safe }}">{{ parent.title }}</a></li>
                 {% endif %}
