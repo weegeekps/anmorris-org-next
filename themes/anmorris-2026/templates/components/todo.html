@@ -7,15 +7,34 @@ SPDX-License-Identifier: GPL-3.0-only
 {# 
 This is a todo stub to serve as a reminder for me.
 
-If it's included in a non-draft page, it will fail the CI build. 
+If it's included in a non-draft page, it will fail the CI build.
+
+# Arguments
+* `message`: string - A useful message that describes the needed task.
+* `issue_id`: integer [optional] - The integer ID for a corresponding GitHub issue.
 #}
-{% component todo(message: string) %}
+{% component todo(message: string, issue_id: integer = 0, @config) %}
 <div class="flex items-center border-2 border-red-800 border-solid mb-4">
     <div class="flex-initial bg-red-800 p-2">
         <p class="text-white font-bold m-0">TODO</p>
     </div>
     <div class="flex-1">
-        <p class="m-0 pl-2">{{ message }}</p>
+        <p class="m-0 pl-2">
+            {{ message }}
+            {% if issue_id > 0 -%}
+                <a class="align-baseline"
+                   href="{{ config.extra.github_repo }}/issues/{{ issue_id }}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                <img class="inline align-middle ml-2 mr-1" src="/icons/github.svg" />[Issue]</a>
+            {%- else -%}
+                <a class="align-baseline"
+                   href="{{ config.extra.github_repo }}/issues/new"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                <img class="inline align-middle ml-2 mr-1" src="/icons/github.svg" />[New Issue]</a>
+            {%- endif %}
+        </p>
     </div>
 </div>
 {% endcomponent todo %}

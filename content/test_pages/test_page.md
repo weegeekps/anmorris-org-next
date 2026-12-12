@@ -347,20 +347,3 @@ Zola uses the [pulldown-cmark](https://github.com/pulldown-cmark/pulldown-cmark)
 
 The site's search index (enabled by `build_search_index = true` in `zola.toml`) will also index this content. Make sure your keywords and descriptions are well-written!
 
----
-
-## Checkboxes Completion
-
-- [x] Create the test page ✅
-- [x] Test all heading levels ✅
-- [x] Test code blocks with multiple languages ✅
-- [x] Test tables ✅
-- [x] Test footnotes ✅
-- [x] Test HTML passthrough ✅
-- [ ] Test images (requires moving to content/ to verify paths)
-- [ ] Test links (requires full site build)
-- [ ] Test callout blocks (theme-dependent)
-
----
-
-_Last updated on 2026-06-20. This is a **Zola Markdown Test Page**._

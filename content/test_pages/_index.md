@@ -12,4 +12,6 @@ weight = 99
 list_pages = true
 +++
 
-You should never see this in production builds.
+You should never see this in production builds. This entire section is intended for use with visual regression tests.
+
+{{ <todo message="Implement visual regression testing." issue_id={1} /> }}

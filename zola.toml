@@ -4,7 +4,7 @@
 
 # The URL the site will be built for
 base_url = "https://anmorris.org"
-title = "anmorris.org"
+title = "Adam N. Morris"
 theme = "anmorris-2026"
 
 # Whether to automatically compile all Sass files in the sass directory
@@ -19,6 +19,7 @@ taxonomies = [
 ]
 
 [markdown]
+github_alerts = true
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
