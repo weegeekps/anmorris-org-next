@@ -7,7 +7,6 @@
 title = "Table Styling"
 description = "Test page for all of the icons used on anmorris.org"
 date = 2026-12-12
-weight = 20
 draft = true
 +++
 

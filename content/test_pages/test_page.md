@@ -8,7 +8,6 @@ title = "Zola Markdown Test Page"
 description = "A comprehensive test of all Zola-supported Markdown features"
 date = 2026-06-20
 updated = 2026-12-27
-weight = 10
 draft = true
 
 [extra]

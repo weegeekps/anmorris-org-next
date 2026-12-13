@@ -1,0 +1,24 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{#
+A figure is an image component that also contains a caption, using semantic web elements.
+
+The provided body is used as the caption content.
+
+Arguments:
+* src: string - A url to the image resource.
+* alt: string - An alt tag for the image element.
+* figure_class: string - A class string to apply to the figure element.
+* img_class: string - A class string to apply to the image element.
+* caption_class: string - A class string to apply to the figcaption element.
+#}
+{% component figure(src: string, alt: string = none, figure_class: string = "w-fit", img_class: string = "w-md", caption_class: string = "text-center") %}
+<figure class="{{ figure_class }}">
+    <img src="{{ src }}" alt="{{ alt }}" class="{{ img_class }}" />
+    <figcaption class="{{ caption_class }}">{{- body -}}</figcaption>
+</figure>
+{% endcomponent %}

@@ -4,8 +4,8 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
 # SPDX-License-Identifier: MIT
 
-title = "Icons Test Page"
-description = "Test page for all of the icons used on anmorris.org"
+title = "Quotes Test Page"
+description = "Test page for quote styling"
 date = 2026-12-12
 weight = 20
 draft = true
