@@ -4,10 +4,28 @@ SPDX-FileCopyrightText: 2026 Adam N. Morris
 SPDX-License-Identifier: GPL-3.0-only
 #}
 
+{#
+This is a specialized quote block with an associated caption.
+
+Arguments:
+* author: string - The author's name.
+* citation: string | none - A citation for the quote.
+* citation_url: string | none - A URL for the citation.
+#}
 {% component quote(author: string, citation: string = none, citation_url: string = none) %}
 <div class="ml-8 mb-4">
-    <p class="text-xl italic">{{ body }}</p>
-    <p>—{{ author }}{% if citation is not none %}, <a class="italic"
-                                                      href="{{ citation_url | safe }}">{{ citation }}</a>{% endif %}</p>
+    <blockquote {% if citation_url is not none -%}cite="{{ citation_url | safe }}"{%- endif %}>
+        <p class="text-xl italic">{{ body }}</p>
+    </blockquote>
+    <p>—{{ author }}{%- if citation is not none -%}
+        <cite>
+            {%- if citation_url is not none -%}
+                , <a class="italic" href="{{ citation_url | safe }}">{{ citation }}</a>
+            {%- else -%}
+                , {{ citation }}
+            {%- endif -%}
+        </cite>
+    {%- endif -%}
+</p>
 </div>
 {% endcomponent quote %}
