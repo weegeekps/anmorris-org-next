@@ -15,7 +15,6 @@ build_search_index = true
 
 taxonomies = [
     { name = "topics", render = false, feed = false },
-    { name = "authors", render = false, feed = false },
 ]
 
 [markdown]

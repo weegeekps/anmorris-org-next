@@ -11,10 +11,6 @@ updated = 2026-12-27
 weight = 10
 draft = true
 
-[taxonomies]
-authors = ["Test Author"]
-topics = ["markdown", "test", "zola"]
-
 [extra]
 math_mode = true
 +++
@@ -312,25 +308,6 @@ Some themes support custom callout blocks inspired by Docusaurus:
 The HTML `<abbr>` tag can contain an abbreviation:
 
 <abbr title="HyperText Markup Language">HTML</abbr> is the standard markup language.
-
----
-
-## Zola Front-matter Variables
-
-Your front matter (YAML) was parsed by Zola. Available in templates:
-
-| Variable       | Value                         | Source               |
-| -------------- | ----------------------------- | -------------------- |
-| `title`        | Zola Markdown Test Page       | Front matter         |
-| `date`         | 2024-01-15                    | Front matter         |
-| `draft`        | false                         | Front matter         |
-| `weight`       | 10                            | Front matter         |
-| `tags`         | [markdown, test, zola]        | Front matter         |
-| `extra.author` | Site Author                   | Front matter `extra` |
-| `content`      | This entire rendered document | Zola variable        |
-| `path`         | test_page (derived)           | Zola variable        |
-
-You can access `{{ page.taxonomies.authors[0] }}`, `{{ page.date }}`, etc. in templates.
 
 ---
 
