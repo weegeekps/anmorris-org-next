@@ -3,7 +3,7 @@
 # 
 # SPDX-License-Identifier: CC-BY-SA-4.0
 
-title = "Gaming"
+title = "Gaming and Extra Life"
 description = "A brief intro into my gaming interests and past pro career."
 authors = ["Adam N. Morris"]
 date = 2026-11-29

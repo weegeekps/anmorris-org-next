@@ -1,0 +1,28 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{#
+This renders a row-major table with the header on the left side.
+
+Arguments:
+* data: array[array[string]] - An array of an array of strings. The inner array is the columns. All rows should have the same column length.
+* has_header: bool - A boolean flag indicating if the first column of every row is a header.
+#}
+{% component row_table(data: array, has_header = true) %}
+<table>
+    {%- for row in data -%}
+        <tr>
+            {%- for column in row -%}
+                {%- if loop.first and has_header -%}
+                    <th scope="row">{{ column | markdown(inline=true) | safe }}</th>
+                {%- else -%}
+                    <td>{{ column | markdown(inline=true) | safe }}</td>
+                {%- endif -%}
+            {%- endfor -%}
+        </tr>
+    {%- endfor -%}
+</table>
+{% endcomponent %}

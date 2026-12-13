@@ -1,0 +1,22 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+
+{#
+An info block component for contextual information.
+
+The body is placed in a div.
+
+Arguments:
+* title: string - The title at the top of the info block.
+* heading_level: integer - The header level to use. Defaults to 3. Set to whatever the appropriate heading level is for a11y.
+#}
+{% component info(title: string, class = "mx-4 my-2 md:mx-8 md:my-4", heading_level = 3) %}
+<div class="{{ class }}">
+    {%- set htag = "h" ~ heading_level -%}
+    <{{ htag }} class="font-header font-semibold not-italic text-lg">{{ title }}</{{ htag }}>
+    <div>{{ body }}</div>
+</div>
+{% endcomponent %}
