@@ -32,7 +32,7 @@ For the purposes of these terms, the following definitions apply to the material
 
 ## Original Content
 
-### Non-code Content
+### Non-Code Content
 
 Unless otherwise indicated, the author licenses the original prose, 3D assets, video, and images under the [Creative Commons][creative-commons] [CC BY-SA 4.0][cc-license] license except where otherwise noted. The portrait image of Adam N. Morris and the logo of this website are licensed under the [Creative Commons][creative-commons] [CC BY-ND 4.0][cc-nd-license].
 
@@ -45,7 +45,7 @@ All code samples written by the author and made available through this blog, whe
 
 The author licenses the original source code of this website, including its templates, stylesheets, and scripts, under the [GNU General Public License, version 3 only][gpl-license].
 
-## Third-party Content
+## Third-Party Content
 
 Third-party material, including fonts, retains its original copyright status and remains subject to any applicable license terms. Third-party software components remain subject to their respective licenses.
 

@@ -8,20 +8,26 @@ SPDX-License-Identifier: GPL-3.0-only
 {% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
 
 {% block main %}
+    {# This is used for date & topics #}
+    {%- set metadata_classes = "font-header text-sm italic mb-0" -%}
+
     {% include "partials/breadcrumbs.html" %}
     <article>
-        <header>
+        <header class="mb-6">
             <h1 class="mb-0">{{ page.title }}</h1>
             {% if page.authors %}
                 <p class="font-header mb-0">By <span class="font-semibold">{{ page.authors | join(sep=", ") }}</strong></p>
             {% endif %}
             {% if page.updated is defined and page.date is defined and page.updated is not none and page.date is not none %}
-                <p class="font-header italic">Last updated {{ page.updated }}, originally written {{ page.date }}</p>
+                <p class="{{ metadata_classes }}">Last updated {{ page.updated }}, originally written {{ page.date }}</p>
             {% elif page.updated is defined and page.date is defined and page.updated is not none and page.date is none %}
                 {# Some pages do not need the originally written date. #}
-                <p class="font-header italic">Last updated {{ page.updated }}</p>
+                <p class="{{ metadata_classes }}">Last updated {{ page.updated }}</p>
             {% elif page.date is defined and page.date is not none %}
-                <p class="font-header italic">Written on {{ page.date }}</p>
+                <p class="{{ metadata_classes }}">Written on {{ page.date }}</p>
+            {% endif %}
+            {% if page.taxonomies["topics"] %}
+                <p class="{{ metadata_classes }}">Filed under {{ page.taxonomies["topics"] | join(sep=", ") }}</p>
             {% endif %}
         </header>
         {{ page.content | safe }}

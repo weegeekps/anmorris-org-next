@@ -37,4 +37,4 @@ One must have feature was I wanted this overlay to require zero installation and
 
 ## Future
 
-For a year or two I've played around with rewriting this using Lit and XState. This is primarily due to the pain of maintenance, which has gotten more difficult over the years. Moving to HTML web components through Lit, with XState to handle _all_ of the business logic and state management will likely greatly simplify maintenance tasks. I hope to eventually get this done, but it's low on my personal priority list at the moment. I did have some problems in 2026 with this, so it may become an urgent need soon.
+For a year or two I've played around with rewriting this using Lit and XState. This is primarily due to the pain of maintenance, which has gotten more difficult over the years. Moving to HTML web components through Lit, with XState to handle _all_ the business logic and state management will likely greatly simplify maintenance tasks. I hope to eventually get this done, but it's low on my personal priority list at the moment. I did have some problems in 2026 with this, so it may become an urgent need soon.

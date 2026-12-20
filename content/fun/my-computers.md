@@ -11,7 +11,7 @@ weight = 10
 draft = true
 +++
 
-I'm a massive nerd, and this site wouldn't be complete without a summary of a few of my computers..
+I'm a massive nerd, and this site wouldn't be complete without a summary of a few of my computers.
 
 ## Current Rig
 
@@ -23,13 +23,13 @@ My daily driver is a [framework Desktop](https://frame.work/desktop) that I boug
 
 My gaming rig is a custom-built machine. I started my current gaming rig around 2013 and it's certainly a "Ship of Theseus." There are currently no components left in it from what I started in 2013. Even the case has been changed&mdash;twice in fact.
 
-This is a beefy machine. I blame [DCS](https://www.digitalcombatsimulator.com/) and other flight simulators for why this is so overbuilt. I've built my sim gear up over the years, starting with a CH Flightstick, moving onto a Saitek X52, Saitek Rudder Pedals, and a headtracker I built in undergrad, to eventually ending up where I'm at today.
+This is a beefy machine. I blame [DCS](https://www.digitalcombatsimulator.com/) and other flight simulators for why this is so overbuilt. I've built my sim gear up over the years, starting with a CH Flightstick, moving onto a Saitek X52, Saitek Rudder Pedals, and a head tracker I built in undergrad, to eventually ending up where I'm at today.
 
-Yes, I have a problem. It's name is combat flight simulation and I'm at peace with it.
+Yes, I have a problem. Its name is combat flight simulation and I'm at peace with it.
 
-{{ <row_table data={[["CPU", "AMD Ryzen 7 9800X3D @ 5.23 Ghz"], ["GPU", "Nvidia RTX 4090 (24 GB VRAM)"], ["RAM", "128 GB <sup class='footnote-reference'><a href='#ram'>1</a></sup>"], ["Total Storage", "19.5 TB"], ["OS", "Windows 11"], ["VR", "Steam Frame"], ["Headtracking", "TrackIR 5 for pancake mode"], ["Flight Stick", "Virpil WarBRD with several different grips."], ["Throttle", "WinWing Orion2 with the Strike Eagle and Hornet grips"], ["Rudder Pedals", "Thrustmaster TPR"], ["Mount", "Next Level Racing Flight Seat Pro"]]} /> }}
+{{ <row_table data={[["CPU", "AMD Ryzen 7 9800X3D @ 5.23 GHz"], ["GPU", "NVIDIA RTX 4090 (24 GB VRAM)"], ["RAM", "128 GB <sup class='footnote-reference'><a href='#ram'>1</a></sup>"], ["Total Storage", "19.5 TB"], ["OS", "Windows 11"], ["VR", "Steam Frame"], ["Head tracking", "TrackIR 5 for pancake mode"], ["Flight Stick", "Virpil WarBRD with several different grips."], ["Throttle", "WinWing Orion2 with the Strike Eagle and Hornet grips"], ["Rudder Pedals", "Thrustmaster TPR"], ["Mount", "Next Level Racing Flight Seat Pro"]]} /> }}
 
-## Favorite Past Computers {#favorites}
+## Computers of the Past {#favorites}
 
 This list is a list of my favorite past computers that I either owned or were issued at work.
 
@@ -42,7 +42,7 @@ This was the lab machine that I did a good 70%-80% of my homework on for the las
 {% </info> %}
 
 {% <info title="Dell XPS B600r"> %}
-My first computer that was fully mine and I didn't have to share. It was also the first and only PC I ever bought pre-built. It was decked out with a Pentium III 133 Mhz, Nvidia RIVA TNT2 Ultra, and 64 MB of RAM. It had many different lives; got me through high school, became my first Linux machine, and then became my home server until about 2014 when it died. RIP.
+My first computer that was fully mine and I didn't have to share. It was also the first and only PC I ever bought prebuilt. It was decked out with a Pentium III 133 MHz, NVIDIA RIVA TNT2 Ultra, and 64 MB of RAM. It had many different lives; got me through high school, became my first Linux machine, and then became my home server until about 2014 when it died. RIP.
 {% </info> %}
 
 {% <info title="LAN PC"> %}
@@ -50,7 +50,7 @@ I started getting into competitive gaming shortly after high school. I spent som
 {% </info> %}
 
 {% <info title="Kaypro II"> %}
-Our family computer when I was very young, and the computer that started it all. Space invaders was my favorite game, but I liked playing, "the typing game," as I called it. (WordStar.)
+Our family computer when I was young, and the computer that started it all. Space invaders was my favorite game, but I liked playing, "the typing game," as I called it. (WordStar.)
 {% </info> %}
 
 There are many other computers that I've used and enjoyed. Honorable mentions are the Amiga 500 and the family 486DX, but these five were the most influential.

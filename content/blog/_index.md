@@ -12,9 +12,9 @@ weight = 10
 show_latest = true
 +++
 
-## About this Blog
+## About This Blog
 
-This blog is where I write up articles on engineering, technology, games, and other topics that interest me. All of the views and opinions expressed here are my own and do not represent the views and opinions of any others.
+This blog is where I write up articles on engineering, technology, games, and other topics that interest me. All the views and opinions expressed here are my own and do not represent the views and opinions of any others.
 
 I firmly believe in the importance of separating facts and scientifically rigorous theory from opinions, and do so in my blog. At the top of every blog article is a clear indicator if the article is opinion or based on research.
 

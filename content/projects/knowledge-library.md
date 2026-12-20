@@ -21,13 +21,13 @@ My Knowledge Library repository is intended to be a repository of information on
 The Web should be a medium for the communication between people: communication through shared knowledge.
 {% </quote> %}
 
-The early Web was very formative for me. I remember using the World Wide Web for the first time with my Dad in 1994 and being amazed that we were reading NASA's website from his office. At some point in those following years I realized the importance of having information at our fingertips and it was clear to teenage me that there were many who aimed to control that information. While I no longer believe that **all** knowledge should be freely available, I do still believe that there is value in facts, guides, articles, reference notes, procedures, and domain knowledge should not be kept to ourselves.
+The early Web was formative for me. I remember using the World Wide Web for the first time with my Dad in 1994 and being amazed that we were reading NASA's website from his office. At some point in those following years I realized the importance of having information at our fingertips and it was clear to teenage me that there were many who aimed to control that information. While I no longer believe that **all** knowledge should be freely available, I do still believe that there is value in facts, guides, articles, reference notes, procedures, and domain knowledge should not be kept to ourselves.
 
 Those years were also formative for me in another way; ADHD. At some point as a teenager, I realized that the only way I could remember complicated topics longer than 5 minutes was to write it down. This created a lifelong habit of taking notes and creating guides and reference sheets for almost every task I do. At some point a few years ago, I started to realize that I had a lot of information. Worse, I had lost some over the years.
 
-The Knowledge Library repository comes directly out of my belief that knowledge should be shared, and that habit of writing notes, guides and reference sheets for myself.
+The Knowledge Library repository comes directly out of my belief that knowledge should be shared, and that habit of writing notes, guides, and reference sheets for myself.
 
-## Why not a Wiki?
+## Why Not a Wiki?
 
 [Wikipedia](https://www.wikipedia.org) is _awesome_. As are other domain specific wikis, such as the [ArchWiki](https://wiki.archlinux.org). The Knowledge Library is not meant to be that detailed. The vast majority of content is closer to a mix of "awesome" lists and distillations of topics.
 
@@ -41,4 +41,4 @@ As of the last update of this page, I am still slowly transcribing and cleaning 
 
 I do intend to allow others to open PRs to correct errors and fix issues, but also eventually add their own content if desired. Before I allow that, I want to create a guide that helps others understand how to write content that is suitable for this project.
 
-A longer term vision is actually hosting this on a sub-domain of [anmorris.org](@/_index.md). I do not expect this to happen anytime soon, as GitHub's Markdown rendering is more than enough for the moment.
+A longer term vision is actually hosting this on a subdomain of [anmorris.org](@/_index.md). I do not expect this to happen anytime soon, as GitHub's Markdown rendering is more than enough for the moment.

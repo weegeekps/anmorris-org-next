@@ -83,7 +83,7 @@
   html {
     -webkit-text-size-adjust: 100%;
     font-feature-settings: normal;
-    font-size: 16px;
+    font-size: 18px;
   }
 
   body {
@@ -179,10 +179,9 @@
   ul,
   ol {
     list-style-position: outside;
-    padding-left: calc(var(--spacing) * 6);
+    padding-left: calc(var(--spacing) * 12);
     font-size: var(--text-base);
     line-height: var(--text-base--line-height);
-    color: var(--color-gray-700);
     margin-bottom: calc(var(--spacing) * 2);
   }
 
@@ -197,10 +196,6 @@
   :is(ul, ol) > :where(:not(:last-child)) {
     margin-block-start: 0;
     margin-block-end: var(--spacing);
-  }
-
-  li::marker {
-    color: var(--color-gray-500);
   }
 
   ul ul,
