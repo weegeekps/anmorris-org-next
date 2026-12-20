@@ -10,9 +10,12 @@ SPDX-License-Identifier: GPL-3.0-only
         <div>
             <p class="text-xs mb-0">© {{ config.extra.copyright_start_year }}{% if current_year > config.extra.copyright_start_year %}-{{ current_year }}{% endif %} Adam N. Morris — Content licensed using CC BY-SA 4.0 or MIT — See <a href="{{ get_url(path="license", trailing_slash=true) }}">License</a> for usage terms.</p>
         </div>
-        <div>
-            <a class="hidden md:inline text-xs mb-0"
-               href="{{ config.extra.github_repo }}">
+        <div class="hidden md:flex space-x-1">
+            <a class="text-xs mb-0"
+               href="{{ get_url(path="blog/atom.xml", trailing_slash=false) }}">
+                <img src="/icons/rss.svg" />
+            </a>
+            <a class="text-xs mb-0" href="{{ config.extra.github_repo }}">
                 <img src="/icons/github.svg" />
             </a>
         </div>

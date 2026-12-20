@@ -23,6 +23,10 @@ SPDX-License-Identifier: GPL-3.0-only
               href="/anm-logo.svg"
               type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="alternate"
+              type="application/atom+xml"
+              title="{{ config.title }}"
+              href="{{ get_url(path="blog/atom.xml", trailing_slash=false) }}" />
         <title>{% block title %}{{ config.title }}{% endblock title %}</title>
         {% block head %}
         {% endblock head %}

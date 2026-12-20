@@ -7,6 +7,7 @@ title = "Blog"
 description = "Writings on engineering, games, and other topics."
 sort_by = "date"
 weight = 10
+generate_feeds = true
 
 [extra]
 show_latest = true

@@ -44,6 +44,7 @@ path = [
     "static/icons/link.svg",
     "static/icons/linkedin.svg",
     "static/icons/mastodon.svg",
+    "static/icons/rss.svg",
     "static/icons/speech.svg",
     "static/icons/steam.svg",
     "static/icons/tag.svg",
