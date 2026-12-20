@@ -11,7 +11,9 @@ weight = 90
 
 ## Social Networking Accounts
 
-<ul class="list-none">
+If you message me on one of these platforms and I don't respond, please do not take it personally. We all deal with a lot of noise and distractions, and I have notifications turned off for most social networks.
+
+<ul class="list-none m-4 pl-0">
  <li>{% <icon_link href="https://github.com/weegeekps/" icon_src="/icons/github.svg"> %}GitHub{% </icon_link> %}</li>
  <li>{% <icon_link href="https://www.linkedin.com/in/adnmorris/" icon_src="/icons/linkedin.svg"> %}LinkedIn{% </icon_link> %}</li>
  <li>{% <icon_link href="https://mastodon.gamedev.place/@weegee101" icon_src="/icons/mastodon.svg"> %}Mastodon{% </icon_link> %}</li>
