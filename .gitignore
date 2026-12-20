@@ -29,6 +29,12 @@ dist-ssr
 
 public
 
+# Vale packages; keep the project vocabulary
+/.vale/styles/*
+!/.vale/styles/config/
+/.vale/styles/config/*
+!/.vale/styles/config/vocabularies/
+
 # Pi Agent Skills
 # Ignore community-downloaded skills and lockfiles to prevent accidental commits
 .pi/skills/*

@@ -14,15 +14,16 @@ Arguments:
 #}
 {% component quote(author: string, citation: string = none, citation_url: string = none) %}
 <div class="ml-8 mb-4">
-    <blockquote {% if citation_url is not none -%}cite="{{ citation_url | safe }}"{%- endif %}>
-        <p class="text-xl italic">{{ body }}</p>
+    <blockquote class="*:text-xl italic"
+                {%- if citation_url is not none -%}cite="{{ citation_url | safe }}"{%- endif %}>
+        {{- body | markdown | safe -}}
     </blockquote>
-    <p>—{{ author }}{%- if citation is not none -%}
+    <p>—{{ author | markdown(inline=true) | safe }}{%- if citation is not none -%}
         <cite>
             {%- if citation_url is not none -%}
-                , <a class="italic" href="{{ citation_url | safe }}">{{ citation }}</a>
+                . <a class="italic" href="{{ citation_url | safe }}">{{ citation | markdown(inline=true) | safe }}</a>
             {%- else -%}
-                , {{ citation }}
+                . {{ citation | markdown(inline=true) | safe }}
             {%- endif -%}
         </cite>
     {%- endif -%}

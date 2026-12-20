@@ -42,6 +42,15 @@ There are currently no unit tests to run.
 - Always favor first-party documentation over third-party resources. That means favor the documentation located in this repo and the official docs for Zola, TypeScript, Tailwind, Lit, xstate, and pnpm. If you use a third-party resource, make it clear that you did.
 - **Focus and Scope Boundaries**: Be extremely precise and focus only on the specific task assigned. Never unilaterally make changes, create files, edit configurations, or implement proactive fixes outside the strict boundaries of the assigned task without explicit user approval. Instead, note any discovered issues/gaps and report them to the user at the end of the task.
 
-## 3. Additional Guidance
+## 3. Vale
+
+- Use `.vale.ini` to configure prose linting for `content/`. Maintain one configuration for narrative, instructional, and research writing; do not require mode-specific flags.
+- Use Vale's spelling checks, Harper for grammar and usage, and proselint for editorial suggestions. Keep subjective recommendations at suggestion severity and avoid rules that unnecessarily constrain authorial voice or academic qualification.
+- Ignore CommonMark heading ID annotations such as `{#next}` when linting. Keep `proselint.CurlyQuotes` disabled.
+- Organize accepted vocabulary in `.vale/styles/config/vocabularies/<bucket>/accept.txt`: use subject buckets such as `Scientific` or `Political` for established terminology, and `Common` for common informal terms such as `ADHDer`. Acceptance permits the spelling; it does not imply formal or scientific endorsement. Add new buckets to `Vocab` in `.vale.ini`; do not create empty buckets in advance.
+- Keep project vocabularies under version control; exclude downloaded Vale packages and dictionaries via `.gitignore`. Declare packages by name in `.vale.ini` and use `vale sync` to install them.
+- Report lint findings without modifying files in `content/`.
+
+## 4. Additional Guidance
 
 - When writing files, validate the path before you write. If you're providing an absolute path or the path includes `anmorris-org-next`, it's probably wrong.

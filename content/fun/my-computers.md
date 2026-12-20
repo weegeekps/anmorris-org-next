@@ -13,13 +13,13 @@ draft = true
 
 I'm a massive nerd, and this site wouldn't be complete without a summary of a few of my computers..
 
-## Current Daily Driver
+## Current Rig
 
 My daily driver is a [framework Desktop](https://frame.work/desktop) that I bought just before the memory crisis started in late 2025. I know there have been others who have had issues with their framework computers, but this has legitimately been one of the best computers I've owned.
 
 {{ <row_table data={[["CPU", "AMD Ryzen AI Max 395 @ 5.19 GHz"], ["GPU", "AMD Radeon 8060S Integrated GPU"], ["RAM/VRAM", "128 GB shared between CPU & GPU using GTT <sup class='footnote-reference'><a href='#ram'>1</a></sup>"], ["Total Storage", "1.84 TB"], ["OS", "EndeavourOS (an Arch-flavour)"], ["Window Manager", "Hyprland or i3"]]} /> }}
 
-## Gaming & Sim Rig
+## Gaming & Sim Rig {#gaming}
 
 My gaming rig is a custom-built machine. I started my current gaming rig around 2013 and it's certainly a "Ship of Theseus." There are currently no components left in it from what I started in 2013. Even the case has been changed&mdash;twice in fact.
 
@@ -29,7 +29,7 @@ Yes, I have a problem. It's name is combat flight simulation and I'm at peace wi
 
 {{ <row_table data={[["CPU", "AMD Ryzen 7 9800X3D @ 5.23 Ghz"], ["GPU", "Nvidia RTX 4090 (24 GB VRAM)"], ["RAM", "128 GB <sup class='footnote-reference'><a href='#ram'>1</a></sup>"], ["Total Storage", "19.5 TB"], ["OS", "Windows 11"], ["VR", "Steam Frame"], ["Headtracking", "TrackIR 5 for pancake mode"], ["Flight Stick", "Virpil WarBRD with several different grips."], ["Throttle", "WinWing Orion2 with the Strike Eagle and Hornet grips"], ["Rudder Pedals", "Thrustmaster TPR"], ["Mount", "Next Level Racing Flight Seat Pro"]]} /> }}
 
-## Favorite Past Computers
+## Favorite Past Computers {#favorites}
 
 This list is a list of my favorite past computers that I either owned or were issued at work.
 
@@ -55,4 +55,4 @@ Our family computer when I was very young, and the computer that started it all.
 
 There are many other computers that I've used and enjoyed. Honorable mentions are the Amiga 500 and the family 486DX, but these five were the most influential.
 
-[^ram]: [Sam Altman](https://finance.yahoo.com/technology/ai/articles/altman-calls-personal-ram-hoarding-211400180.html) can kiss my ass.
+[^ram]: [Sam Altman](https://finance.yahoo.com/technology/ai/articles/altman-calls-personal-ram-hoarding-211400180.html) can kiss my a**. Such a poor take from him.
