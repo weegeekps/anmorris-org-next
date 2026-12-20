@@ -11,7 +11,7 @@ SPDX-License-Identifier: GPL-3.0-only
     <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 md:mb-16">
         <div>{{ section.content | safe }}</div>
         <div>
-            <ul class="list-none">
+            <ul class="list-none p-0">
                 {% for path in section.subsections %}
                     {% set sub = get_section(path=path) %}
                     <li>
@@ -30,7 +30,16 @@ SPDX-License-Identifier: GPL-3.0-only
                         {% endif %}
                         {% if sub.extra.show_latest %}
                             {% set latest_post = sub.pages[0] %}
-                            <p class="pl-4"><span class="italic">Latest Post:</span> <a href="{{ latest_post.permalink | safe }}">{{ latest_post.title }}</a></p>
+                            <p class="pl-5 pt-1">
+                                <span class="text-gray-600">Latest Post:</span> <a class="font-header"
+                                                                                   href="{{ latest_post.permalink | safe }}">{{ latest_post.title }}</a>
+                                {%- if latest_post.updated is defined and latest_post.updated is not none -%}
+                                    <span class="italic>, updated on {{ latest_post.updated }}</span> {%- elif latest_post.date is defined and latest_post.date is not none -%} <span class="
+                                          italic
+                                          text-sm
+                                          ">, published on {{ latest_post.date }}</span>
+                                {%- endif -%}
+                            </p>
                         {% endif %}
                     </li>
                 {% endfor %}

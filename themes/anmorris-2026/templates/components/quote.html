@@ -18,7 +18,7 @@ Arguments:
                 {%- if citation_url is not none -%}cite="{{ citation_url | safe }}"{%- endif %}>
         {{- body | markdown | safe -}}
     </blockquote>
-    <p>—{{ author | markdown(inline=true) | safe }}{%- if citation is not none -%}
+    <p class="text-gray-700">—{{ author | markdown(inline=true) | safe }}{%- if citation is not none -%}
         <cite>
             {%- if citation_url is not none -%}
                 . <a class="italic" href="{{ citation_url | safe }}">{{ citation | markdown(inline=true) | safe }}</a>
