@@ -3,7 +3,7 @@
 # 
 # SPDX-License-Identifier: CC-BY-SA-4.0
 
-title = "anmorris.org"
+title = "Home"
 +++
 
 {% <quote author="Edsger W. Dijkstra"> %}

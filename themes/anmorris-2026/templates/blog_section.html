@@ -1,0 +1,42 @@
+{#
+SPDX-FileCopyrightText: 2026 Adam N. Morris
+
+SPDX-License-Identifier: GPL-3.0-only
+#}
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} | {{ config.title }}{% endblock title %}
+
+{% block main %}
+    {% include "partials/breadcrumbs.html" %}
+    <section>
+        <header class="mb-8">
+            <h1 class="m-0">Unfortunately, I Have Thoughts</h1>
+            <h2 class="m-0 mb-2">The essays, observations, and diversions of Adam N. Morris</h2>
+            <p class="text-xs">
+                First time here? <a href="{{ get_url(path="blog/about") | safe }}">Read this to learn more about my blog.</a>
+            </p>
+        </header>
+        {{ section.content | safe }}
+        {% if section.pages %}
+            <ul class="list-none m-0 p-0">
+                {% for page in section.pages %}
+                    <li class="m-0 p-0 rounded-md hover:shadow-2xl ring-inset hover:ring-1 hover:ring-slate-200 transition-[transform,box-shadow] duration-500 ease-out transform-3d motion-safe:hover:scale-101">
+                        <a class="text-inherit no-underline" href="{{ page.permalink | safe }}">
+                            <article class="p-4">
+                                <header class="mb-2">
+                                    <h3 class="m-0 text-2xl">{{ page.title }}</h3>
+                                    {% include "partials/page_metadata.html" %}
+                                </header>
+                                {{ page.summary | safe }}
+                                <footer>
+                                    <p class="text-sky-800">Continue reading...</p>
+                                </footer>
+                            </article>
+                        </a>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </section>
+{% endblock main %}
